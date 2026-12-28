@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#2C332F">
+<title>Liame · The post office</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232C332F'/%3E%3Cpath d='M11 20h42v27H11z' fill='%23F8F7F2'/%3E%3Cpath d='M11 20l21 16 21-16' fill='none' stroke='%239A4A3A' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sen:wght@400..800&family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="office.css?v=693b0271ae">
+</head>
+<body>
+<div id="lock" class="lock" hidden>
+  <form class="lockcard" id="lockform">
+    <svg viewBox="0 0 120 84" width="96" aria-hidden="true"><path d="M4 6h112v72H4z" fill="#F8F7F2" stroke="#2C332F" stroke-width="3"/><path d="M4 6l56 42L116 6" fill="none" stroke="#2C332F" stroke-width="3"/><circle cx="60" cy="50" r="11" fill="#9A4A3A"/></svg>
+    <h1>Liame's post office</h1>
+    <p>Use the same password as Postcard.<br><span lang="vi">Dùng chung mật khẩu với Postcard.</span></p>
+    <label class="sr" for="pw">Password</label>
+    <input id="pw" type="password" autocomplete="current-password" placeholder="Password / Mật khẩu" required>
+    <label class="keep"><input type="checkbox" id="keep" checked> Remember me on this device</label>
+    <button class="btn" type="submit">Open the office</button>
+    <p id="lockerr" class="err" role="alert"></p>
+  </form>
+</div>
+
+<div id="app" hidden>
+  <header class="top">
+    <div class="brand"><b>Liame</b><span id="t-role"></span></div>
+    <div class="status" id="status" role="status"></div>
+    <div class="right"><span id="clock" class="clock"></span>
+      <div class="lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="vi">VI</button></div></div>
+  </header>
+  <main class="cols">
+    <section class="left" id="left">
+      <div class="scenebox"><div class="scenepan" id="pan"><div class="scenein">
+        <svg id="scene" viewBox="0 0 1200 600" role="img" aria-label="Liame's post office"></svg>
+        <div class="bubble" id="bubble"><span id="bubbletext"></span></div></div></div>
+        <div class="legend" id="legend"></div></div>
+      <section class="block"><h2 id="h-flow"></h2><div class="flow" id="flow"></div><div class="flowmore" id="flowmore" aria-live="polite"></div></section>
+      <section class="block" id="b-todo"><h2 id="h-todo"></h2><div id="todo" class="todo"></div></section>
+      <div class="two">
+        <section class="block"><h2 id="h-trust"></h2><p class="sub" id="s-trust"></p><div id="chart" class="chart"></div><details class="nums"><summary id="d-nums"></summary><div id="numtable"></div></details></section>
+        <section class="block"><h2 id="h-road"></h2><p class="sub" id="s-road"></p><ol class="road" id="road"></ol></section>
+      </div>
+      <section class="block"><h2 id="h-day"></h2><p class="sub" id="s-day"></p><div id="day" class="day"></div></section>
+      <section class="block"><h2 id="h-diary"></h2><ul class="diary" id="diary"></ul></section>
+    </section>
+    <aside class="chat" id="chat">
+      <div class="chathead"><svg viewBox="-34 -128 68 68" class="face" id="face" aria-hidden="true"></svg><div><b>Liame</b><span id="chatstate"></span></div></div>
+      <div class="msgs" id="msgs" role="log" aria-live="polite"></div>
+      <div class="chips" id="chips"></div>
+      <form class="send" id="sendform"><label class="sr" for="box" id="l-box"></label><textarea id="box" rows="1" maxlength="1800"></textarea><button class="btn" id="sendbtn" type="submit"></button></form>
+      <p class="fine" id="fine"></p>
+    </aside>
+  </main>
+  <nav class="tabs"><button data-tab="office" class="on"></button><button data-tab="chat"></button></nav>
+</div>
+<script src="scene.js?v=693b0271ae"></script>
+<script src="office.js?v=693b0271ae"></script>
+</body>
+</html>
